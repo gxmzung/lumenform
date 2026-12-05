@@ -14,26 +14,11 @@
 
 ## Project Members
 
-| 박하음 · Haeum Park | 이영준 · YoungJoon Lee |
-| :---: | :---: |
-| **Architecture** | **Computer Engineering** |
-| Spatial & Visual Design | Engineering & Creative Technology |
-| 공간 설계 · 조형 · 시각화 | 임베디드 · 소프트웨어 · 시스템 통합 |
-| Pai Chai University | Pai Chai University |
+<img src="docs/images/members.svg" alt="박하음 Haeum Park — Architecture; 이영준 YoungJoon Lee — Computer Engineering" width="100%" />
 
 ## Design & Technology
 
-| Design & Architecture | Engineering & Technology |
-| :--- | :--- |
-| ![Figma](https://img.shields.io/badge/Figma-30363D?style=flat-square&logo=figma&logoColor=white) | ![Python](https://img.shields.io/badge/Python-30363D?style=flat-square&logo=python&logoColor=white) |
-| ![Illustrator](https://img.shields.io/badge/Illustrator-30363D?style=flat-square&logo=adobeillustrator&logoColor=white) | ![C](https://img.shields.io/badge/C-30363D?style=flat-square&logo=c&logoColor=white) |
-| ![Photoshop](https://img.shields.io/badge/Photoshop-30363D?style=flat-square&logo=adobephotoshop&logoColor=white) | ![C++](https://img.shields.io/badge/C%2B%2B-30363D?style=flat-square&logo=cplusplus&logoColor=white) |
-| ![AutoCAD](https://img.shields.io/badge/AutoCAD-30363D?style=flat-square&logo=autocad&logoColor=white) | ![TypeScript](https://img.shields.io/badge/TypeScript-30363D?style=flat-square&logo=typescript&logoColor=white) |
-| ![SketchUp](https://img.shields.io/badge/SketchUp-30363D?style=flat-square&logo=sketchup&logoColor=white) | ![ESP32](https://img.shields.io/badge/ESP32-30363D?style=flat-square&logo=espressif&logoColor=white) |
-| ![Rhino 3D](https://img.shields.io/badge/Rhino%203D-30363D?style=flat-square&logo=rhinoceros&logoColor=white) | ![Arduino](https://img.shields.io/badge/Arduino-30363D?style=flat-square&logo=arduino&logoColor=white) |
-| ![Blender](https://img.shields.io/badge/Blender-30363D?style=flat-square&logo=blender&logoColor=white) | ![OpenCV](https://img.shields.io/badge/OpenCV-30363D?style=flat-square&logo=opencv&logoColor=white) |
-| ![TouchDesigner](https://img.shields.io/badge/TouchDesigner-30363D?style=flat-square&logo=touchdesigner&logoColor=white) | ![Three.js](https://img.shields.io/badge/Three.js-30363D?style=flat-square&logo=threedotjs&logoColor=white) |
-|  | ![GitHub](https://img.shields.io/badge/GitHub-30363D?style=flat-square&logo=github&logoColor=white) |
+<img src="docs/images/tech-stack.svg" alt="Design and engineering toolset" width="100%" />
 
 *Planned toolset · 프로젝트 적용 및 학습 예정 도구 포함*
 
